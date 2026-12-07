@@ -1,6 +1,6 @@
 # ============================================================
 # Nombre del estudiante: Hayder Johan Peñarete
-# Grupo: 
+# Grupo: 213022_1012
 # Programa: Ingeniería de Sistemas
 # Código Fuente: autoría propia
 # ============================================================
